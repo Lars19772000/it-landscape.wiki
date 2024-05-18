@@ -3,19 +3,17 @@ FUNCTIONALITEITEN DOCKER
 
 
 1.	Inleiding tot Docker:
-•	Korte uitleg over wat Docker is en waarom het wordt gebruikt.
-•	Belangrijkste concepten van Docker, zoals containers, images, Dockerfile en Docker Hub.
 
 - Docker is een programma waarmee je applicaties met andere kan delen. Stel, een applicatie werkt op jouw computer maar niet op de computer van je vriend. Met Docker kan je een bepaalde ‘versie’ creëren van deze applicatie dat de nodige ‘dependenties’ verzamelt op de kunnen werken. Deze versie kan je dan delen met je vriend zodat de applicatie ook op zijn computer werkt!
 
 -	Images:
-Dit is een template dat bepaalt welke dependecies er nodig zijn om de applicatie op een andere computer te laten draaien.
+Dit is een template dat bepaalt welke dependencies er nodig zijn om de applicatie op een andere computer te laten draaien.
 
 -	Containers:
 Nadat een image is  aangemaakt, kan deze worden verpakt in een container. Deze container bevat de applicatie en kan gedeeld worden met andere.
 
 -	Dockerfile:
-Deze file doen je aan te maken in de applicatie waarvan je wenst een image te maken. Deze file moet geen extension hebben.
+Deze file dien je aan te maken in de applicatie waarvan je wenst een image te maken. Deze file moet geen extension hebben.
 
 Een voorbeeld van de inhoud van een Dockerfile is:
 
@@ -25,8 +23,6 @@ COPY . .
 RUN yarn install --production
 CMD ["node", "src/index.js"]
 
-***UITLEGGEN***
-
 
 -	Docker Hub:
 
@@ -34,12 +30,14 @@ Docker Hub is een platform waarop je makkelijk containers kan delen met anderen!
 
 
 
-
-
-
 1.	Installatie-instructies:
-•	Stapsgewijze instructies voor het installeren van Docker op verschillende besturingssystemen (Windows, macOS, Linux).
-•	Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het installatieproces.
+
+- Ga naar https://www.docker.com/products/docker-desktop/
+- Klik op het dropdown menu en selecteer voor welk besturingssysteem je Docker wilt downloaden.
+- Vervolgens wordt Docker Installer.exe gedownload. Open deze en volg de verdere instructies die in deze file staan.
+
+
+
 
 1.	Basiscommando's:
 •	Overzicht van enkele basiscommando's voor Docker, zoals: 
@@ -57,11 +55,20 @@ met bijhorende informatie zoals container ID, naam van de gebruikte image, wanne
 
 •	docker images  Geeft een overzicht van alle images die zijn aangemaakt/binnengehaald op je computer met bijhorende info zoals de naam van de image, de tag, de image ID, wanneer deze is aangemaakt en de grootte.
 
+
+
 •	Korte uitleg van de functie van elk commando en hoe het te gebruiken.
 
 1.	Dockerfile:
-•	Uitleg over wat een Dockerfile is en hoe het wordt gebruikt om Docker-images aan te maken.
-•	Voorbeeld Dockerfile met eenvoudige instructies, zoals het bouwen van een image met een eenvoudige webserver. Je mag hiervoor de Dockerfile van het voorbeeldproject gebruiken.
+Deze file dien je aan te maken in de applicatie waarvan je wenst een image te maken. Deze file moet geen extension hebben.
+
+Voorbeeld van de inhoud van een Dockerfile:
+FROM node:18-alpine
+WORKDIR /app
+COPY . .
+RUN yarn install --production
+CMD ["node", "src/index.js"]
+
 
 1.	Docker Compose:
 •	Introductie tot Docker Compose en hoe het wordt gebruikt om meerdere Docker-containers te beheren.
@@ -77,6 +84,9 @@ EIGEN ERVARING MET DOCKER
 -	Intuïtieve SaaS.
 
 
+
+
+
 Inleiding tot jouw gekozen CMS:
 
 •	Korte uitleg over welk CMS je gekozen hebt, en waarom.
@@ -88,7 +98,7 @@ Het is compatibel met een groot aantal plug-ins wat je ervaring met het bouwen v
 
 •	Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
 
-De editor die wordt gebruikt voor WordPress is de standaard editor (Classic editor) en de Gutenberg editor. De worden gebruikt voor wijzigingen aan te brengen op je webstie.
+De editor die wordt gebruikt voor WordPress is de standaard editor (Classic editor) en de Gutenberg editor. De worden gebruikt voor wijzigingen aan te brengen op je website.
 
 WordPress is voornamelijk geprogrammeerd met PHP en JS. Als gebruiker kan je zelf wijzigingen aanbrengen via code met HTML, CSS en JS.
 
