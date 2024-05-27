@@ -178,7 +178,7 @@ Jouw cv pagina:
 >    driver: local
 
 
-12) In je terminal, navigeer dan de folder waarin de docker-compose.yml zich in bevindt en voer de volgende command uit:
+12) In je terminal, navigeer naar de folder waarin de docker-compose.yml zich bevindt en voer de volgende command uit:
 docker compose up -d
 
 
