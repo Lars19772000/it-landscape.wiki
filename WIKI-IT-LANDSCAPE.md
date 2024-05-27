@@ -17,11 +17,11 @@ Deze file dien je aan te maken in de applicatie waarvan je wenst een image te ma
 
 Een voorbeeld van de inhoud van een Dockerfile is:
 
-FROM node:18-alpine
-WORKDIR /app
-COPY . .
-RUN yarn install --production
-CMD ["node", "src/index.js"]
+>FROM node:18-alpine
+>WORKDIR /app
+>COPY . .
+>RUN yarn install --production
+>CMD ["node", "src/index.js"]
 
 
 -	Docker Hub:
@@ -63,11 +63,11 @@ met bijhorende informatie zoals container ID, naam van de gebruikte image, wanne
 Deze file dien je aan te maken in de applicatie waarvan je wenst een image te maken. Deze file moet geen extension hebben.
 
 Voorbeeld van de inhoud van een Dockerfile:
-FROM node:18-alpine
-WORKDIR /app
-COPY . .
-RUN yarn install --production
-CMD ["node", "src/index.js"]
+>FROM node:18-alpine
+>WORKDIR /app
+>COPY . .
+>RUN yarn install --production
+>CMD ["node", "src/index.js"]
 
 
 1.	Docker Compose:
@@ -107,10 +107,10 @@ Opstart-instructies:
 
 
 1) Haal de recentste versie van de MySQL image binnen. Open je terminal en type in:
-docker run -d --name (naam van je container) -e MYSQL_ROOT_PASSWORD=(je wachtoord) mysql:latest
+> docker run -d --name (naam van je container) -e MYSQL_ROOT_PASSWORD=(je wachtoord) mysql:latest
 
 2) Haal de recentste versie van de Drupal image binnen. Type in je terminal:
-docker run -d --name (naam van je container) -p 8080:80 --link (naam van je database) -e MYSQL_ROOT_USERNAME=root -e MYSQL_ROOT_PASSWORD (je wachtoord) drupal:latest
+> docker run -d --name (naam van je container) -p 8080:80 --link (naam van je database) -e MYSQL_ROOT_USERNAME=root -e MYSQL_ROOT_PASSWORD (je wachtoord) drupal:latest
 
 3) Open je webbrowser en geef het volgende in je URL-balk:
 localhost:8080 en vervoledig de configuratie van je website.
