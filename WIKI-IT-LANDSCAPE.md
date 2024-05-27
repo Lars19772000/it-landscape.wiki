@@ -137,11 +137,11 @@ OPSTARTEN MONGODB DATABASE VIA DOCKER COMPOSE:
 1) Open je terminal op je computer
 
 2) Geef de volgende command in om een container te runnen met de MongoDB image:
-´docker run -d --name (naam van je database) \
+> docker run -d --name (naam van je database) \
 > -e MONGO_INITDB_ROOT_USERNAME=(je username) \
 > -e MONGO_INITDB_ROOT_PASSWORD=(je wachtwoord) \
 > -p 27017:27017 -v (naam van je volume):/data/db  \
-> mongo:7.0`
+> mongo:7.0
 
 
 3) Kijk na of de container aan het runnen is door 'docker ps' in te geven in je terminal.
@@ -162,20 +162,20 @@ OPSTARTEN MONGODB DATABASE VIA DOCKER COMPOSE:
 
 11) Plaats deze code in de docker-compose.yml file:
 
-`version: "3.8"`
-`services:`
-  `mongo:`
-    `image: mongo:7.0`
-    `environment:`
-      `MONGO_INITDB_ROOT_USERNAME: mongoadmin`
-      `MONGO_INITDB_ROOT_PASSWORD: root`
-    `ports:`
-      `- 27017:27017`
-    `volumes:`
-      `- mongodata:/data/db`
-`volumes:`
-  `mongodata:`
-    `driver: local`
+```version: "3.8"```
+```services:```
+  ```mongo:```
+    ```image: mongo:7.0```
+    ```environment:```
+      ```MONGO_INITDB_ROOT_USERNAME: mongoadmin```
+      ```MONGO_INITDB_ROOT_PASSWORD: root```
+    ```ports:```
+      ```- 27017:27017```
+    ```volumes:```
+      ```- mongodata:/data/db```
+```volumes:```
+  ```mongodata:```
+    ```driver: local```
 
 
 12) In je terminal, navigeer dan de folder waarin de docker-compose.yml zich in bevindt en voer de volgende command uit:
