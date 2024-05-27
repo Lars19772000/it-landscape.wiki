@@ -162,20 +162,20 @@ OPSTARTEN MONGODB DATABASE VIA DOCKER COMPOSE:
 
 11) Plaats deze code in de docker-compose.yml file:
 
-`version: "3.8"
-services:
-  mongo:
-    image: mongo:7.0
-    environment:
-      MONGO_INITDB_ROOT_USERNAME: mongoadmin
-      MONGO_INITDB_ROOT_PASSWORD: root
-    ports:
-      - 27017:27017
-    volumes:
-      - mongodata:/data/db
-volumes:
-  mongodata:
-    driver: local`
+`version: "3.8"`
+`services:`
+  `mongo:`
+    `image: mongo:7.0`
+    `environment:`
+      `MONGO_INITDB_ROOT_USERNAME: mongoadmin`
+      `MONGO_INITDB_ROOT_PASSWORD: root`
+    `ports:`
+      `- 27017:27017`
+    `volumes:`
+      `- mongodata:/data/db`
+`volumes:`
+  `mongodata:`
+    `driver: local`
 
 
 12) In je terminal, navigeer dan de folder waarin de docker-compose.yml zich in bevindt en voer de volgende command uit:
