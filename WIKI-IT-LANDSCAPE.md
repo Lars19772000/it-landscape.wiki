@@ -191,4 +191,7 @@ Jouw cv pagina:
 12) In je terminal, navigeer naar de folder waarin de docker-compose.yml zich bevindt en voer de volgende command uit:
 docker compose up -d
 
+BRON(NEN):
+https://www.youtube.com/watch?v=gFjpv-nZO0U&ab_channel=ScriptBytes
+
 
