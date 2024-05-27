@@ -1,5 +1,5 @@
 
-FUNCTIONALITEITEN DOCKER
+# FUNCTIONALITEITEN DOCKER
 
 
 1.	Inleiding tot Docker:
@@ -87,7 +87,7 @@ EIGEN ERVARING MET DOCKER
 
 
 
-Inleiding tot jouw gekozen CMS:
+# CMS
 
 •	Korte uitleg over welk CMS je gekozen hebt, en waarom.
 
@@ -131,7 +131,7 @@ Jouw cv pagina:
 
 
 
-OPSTARTEN MONGODB DATABASE VIA DOCKER COMPOSE:
+# OPSTARTEN MONGODB DATABASE VIA DOCKER COMPOSE:
 
 
 1) Open je terminal op je computer
