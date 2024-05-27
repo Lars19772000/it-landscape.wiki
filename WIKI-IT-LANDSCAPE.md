@@ -89,33 +89,42 @@ EIGEN ERVARING MET DOCKER
 
 # CMS
 
-•	Korte uitleg over welk CMS je gekozen hebt, en waarom.
-
-	Ik heb voor WordPress gekozen. In het verleden heb ik hier al reeds mee gewerkt en vond het een gebruiksvriendelijke CMS.
-
-Het is compatibel met een groot aantal plug-ins wat je ervaring met het bouwen van een website een unieke touch kan geven.
+Ik heb voor Drupal gekozen omdat dit een CMS is die mij nog niet bekend was. Ik hoop met de opdracht meer kennis en inzicht te krijgen over Drupal.
 
 
-•	Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
+EDITORS:
+Voor Drupal zijn er heel wat editors. Enkele voorbeelden zijn PhpStorm en Sublime Text.
 
-De editor die wordt gebruikt voor WordPress is de standaard editor (Classic editor) en de Gutenberg editor. De worden gebruikt voor wijzigingen aan te brengen op je website.
+ACHTERLIGGENDE PROGRAMMEERTAAL:
+De archterliggende programmeertaal voor Drupal is PHP. Deze programmeertaal wordt gebruikt voor het aanmaken van dynamische websites.
 
-WordPress is voornamelijk geprogrammeerd met PHP en JS. Als gebruiker kan je zelf wijzigingen aanbrengen via code met HTML, CSS en JS.
-
-Enkele populaire websites die gebruik maken van WordPress zijn de websites van Time Magazine, NASA en New York Post.
-
+POPULAIRE WEBSITES:
+Enkele populaire website die gebruik maken van deze CMS zijn Tesla Motors, Nokia en de website van de Universiteit van Oxford.
 
 
 
 Opstart-instructies:
 
-•	Stapsgewijze instructies voor het opstarten van jouw gekozen CMS via Docker.
 
-1.	Pull de image voor Wordpress via https://hub.docker.com/_/wordpress  met het commando ‘docker pull wordpress’.
+1) Haal de recentste versie van de MySQL image binnen. Open je terminal en type in:
+docker run -d --name (naam van je container) -e MYSQL_ROOT_PASSWORD=(je wachtoord) mysql:latest
 
-2.	Maak een container aan met het commando: ‘docker run --name wordpress-docker -p 8080:80 -d wordpress’. Dit zorgt ervoor dat de container op poort 8080:80 van je computer zal draaien.
+2) Haal de recentste versie van de Drupal image binnen. Type in je terminal:
+docker run -d --name (naam van je container) -p 8080:80 --link (naam van je database) -e MYSQL_ROOT_USERNAME=root -e MYSQL_ROOT_PASSWORD (je wachtoord) drupal:latest
 
-•	Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
+3) Open je webbrowser en geef het volgende in je URL-balk:
+localhost:8080 en vervoledig de configuratie van je website.
+
+4) Kies voor MySQL bij Database type. Geef de datatbase naam, username en password op dat je hebt gebruikt om deze aan te maken.
+
+5) Bij advanced options, geef de naam van de container naam van MySQL.
+
+6) Installeer vervolgens Drupal  en kies voor een e-mailadress, username en password voor je site.
+Je kan ook je regionale instellingen aanpassen (land en tijdzone).
+
+
+GEBRUIKE BRON(NEN):
+https://www.youtube.com/watch?v=33K78rUWX0o&ab_channel=D4Drupal 
 
 
 
@@ -128,6 +137,7 @@ Jouw cv pagina:
 
 
 •	Voeg ook een screenshot toe met het eindresultaat
+
 
 
 
