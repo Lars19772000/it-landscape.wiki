@@ -1,8 +1,8 @@
 
-# FUNCTIONALITEITEN DOCKER
+#DOCKER
 
 
-1.	Inleiding tot Docker:
+## Inleiding tot Docker
 
 - Docker is een programma waarmee je applicaties met andere kan delen. Stel, een applicatie werkt op jouw computer maar niet op de computer van je vriend. Met Docker kan je een bepaalde ‘versie’ creëren van deze applicatie dat de nodige ‘dependenties’ verzamelt op de kunnen werken. Deze versie kan je dan delen met je vriend zodat de applicatie ook op zijn computer werkt!
 
@@ -139,7 +139,7 @@ Je kan ook je regionale instellingen aanpassen (land en tijdzone).
 
 
 
-GEBRUIKE BRON(NEN):
+BRON(NEN):
 https://www.youtube.com/watch?v=33K78rUWX0o&ab_channel=D4Drupal 
 
 
@@ -159,7 +159,7 @@ Jouw cv pagina:
 
 # MONGODB
 
-## Inleiding
+## Inleiding tot MongoDB:
 
 MongoDB is een populaire non-relational document database.
 Informatie wordt opgeslagen on documenten. Enkele voorbeelden van deze formaten zijn JSON, YAML, BSON
