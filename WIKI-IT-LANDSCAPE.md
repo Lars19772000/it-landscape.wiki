@@ -96,7 +96,7 @@ EIGEN ERVARING MET DOCKER
 # CMS
 
 Ik heb voor Drupal gekozen omdat dit een CMS is die mij nog niet bekend was. Ik hoop met de opdracht meer kennis en inzicht te krijgen over Drupal.
-Drupal is ontwikkeld door Dries Buytaert in 2001. Origineel was Drupal een bulleting board system.
+Drupal is ontwikkeld door Dries Buytaert in 2001. Origineel was Drupal een bulletin board system.
 
 
 EDITORS:
