@@ -164,17 +164,37 @@ Jouw cv pagina:
 
 3) Kijk na of de container aan het runnen is door 'docker ps' in te geven in je terminal.
 
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/12243cc1-e8bc-4012-8168-331f9baacb36)
+
+
 4) Open Visual Studio Code en installeer en activeer de MongoDB for VS Code extension
 
-5) Het logo van MongoDB zal verschijnen langs de zijkant, klik hierop en selecteer 'Add Connection'.
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/eb298bcf-ac04-4fb8-be71-195ca1d8d931)
+
+
+5) Het logo van MongoDB zal verschijnen langs de zijkant, klik hierop en selecteer 'Add Connection'. Indien je al reeds een connection hebt gemaakt in een vorig project, kan je op het plusteken klikken.
+
 
 6) Hier kan je kiezen om te connecteren met een connection string of met een open form.
 
-7) Als je kiest voor open form, zorg ervoor dat de hostnaam 'localhost' is en de poort overeenkomst met diegene voor de Docker container (in dit geval, 27017)
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/f705123a-69d3-4024-87ad-10de9afec64c)
 
-8) Geef de username en password op dat je hebt gekozen voor de container.
+7) Als je kiest voor open form, zorg ervoor dat in de tab 'General' de hostnaam 'localhost' is en de poort overeenkomst met diegene voor de Docker container (in dit geval, 27017)
+
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/573c5138-dcb7-43af-b93a-4cc1530eeab8)
+
+
+8) In de tab 'Authentication', geef de username en password op dat je hebt gekozen voor de container. Klik daarna op 'Save & Connect'.
+
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/0ee37776-a4ca-437a-bafd-ea9b78765408)
+
+
+
 
 9) Als je dit hebt gedaan, verschijnen er drie databases langs de zijkant: 'admin','condif' en 'local'.
+
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/bd7d30eb-940c-4eaf-b51f-6e0103674947)
+
 
 10) Open een nieuwe file binnen Visual Studio Code en maak een docker-compose.yml file aan.
 
@@ -195,9 +215,15 @@ Jouw cv pagina:
 >  mongodata:
 >    driver: local
 
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/82bb0fe0-4c45-40ef-bc27-018547273dbc)
+
+
 
 12) In je terminal, navigeer naar de folder waarin de docker-compose.yml zich bevindt en voer de volgende command uit:
 docker compose up -d
+
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/54eedb5c-8fcb-4b38-b7c1-bb8c11bd857d)
+
 
 BRON(NEN):
 https://www.youtube.com/watch?v=gFjpv-nZO0U&ab_channel=ScriptBytes
