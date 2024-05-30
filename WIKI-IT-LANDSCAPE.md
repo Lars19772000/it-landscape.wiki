@@ -157,8 +157,20 @@ Jouw cv pagina:
 
 
 
-# OPSTARTEN MONGODB DATABASE VIA DOCKER COMPOSE:
+# MONGODB
 
+## Inleiding
+
+MongoDB is een populaire non-relational document database.
+Informatie wordt opgeslagen on documenten. Enkele voorbeelden van deze formaten zijn JSON, YAML, BSON
+Ieder object wordt geplaatst in een apart document. In tegenstelling tot een realtionele database waar elk object in  dezelfde tafel wordt geplaatst.
+
+MongoDB is zeer flexibel. Bij de wijziging van een veldnaam wordt niet de gehele relationele integriteit van de database verpest. Dit is wel het geval bij een relationele database.
+
+Een instantie van een MongoDB databse bevat collection. Dit zijn documents die de informatie van een record bijhouden in bv. een JSON-formaat. Dit maakt gebruik van key-value/field-value pairs om de data op te slaan. De fields zijn uniek binnen document maar kunnen ook voorkomen in andere documenten (bv. name, age, city, etc..) een value is de waarde dat wordt gegeven aan deze field (bv. lars, 23, aarschot). Deze kunnen ook voorkomen in een ander document maar zijn bedoeld voor een bepaalde record te karakteriseren.
+
+
+## Opzetten van een MongoDB database
 
 1) Open je terminal op je computer
 
