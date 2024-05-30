@@ -162,7 +162,7 @@ Jouw cv pagina:
 ## Inleiding tot MongoDB:
 
 MongoDB is een populaire non-relational document database.
-Informatie wordt opgeslagen on documenten. Enkele voorbeelden van deze formaten zijn JSON, YAML, BSON
+Informatie wordt opgeslagen in documenten. Enkele voorbeelden van deze formaten zijn JSON, YAML, BSON
 Ieder object wordt geplaatst in een apart document. In tegenstelling tot een realtionele database waar elk object in  dezelfde tafel wordt geplaatst.
 
 MongoDB is zeer flexibel. Bij de wijziging van een veldnaam wordt niet de gehele relationele integriteit van de database verpest. Dit is wel het geval bij een relationele database.
