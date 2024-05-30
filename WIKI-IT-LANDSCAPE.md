@@ -34,7 +34,13 @@ Docker Hub is een platform waarop je makkelijk containers kan delen met anderen!
 
 - Ga naar https://www.docker.com/products/docker-desktop/
 - Klik op het dropdown menu en selecteer voor welk besturingssysteem je Docker wilt downloaden.
+
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/6f914a02-6b03-459f-afb1-d08400ac4416)
+
+
 - Vervolgens wordt Docker Installer.exe gedownload. Open deze en volg de verdere instructies die in deze file staan.
+
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/3a1f2f97-310d-4931-a1ed-729e9990b5e9)
 
 
 
