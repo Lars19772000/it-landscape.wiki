@@ -146,7 +146,8 @@ Jouw cv pagina:
 
 1) Open je terminal op je computer
 
-<img width="829" alt="Schermafbeelding 2024-05-30 100032" src="https://github.com/Lars19772000/it-landscape/assets/55390608/61ef7e43-1533-4010-a117-8956610a8554">
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/2c885e29-e1b7-417b-be0b-350c75ece218)
+
 
 
 2) Geef de volgende command in om een container te runnen met de MongoDB image:
@@ -155,6 +156,10 @@ Jouw cv pagina:
 > -e MONGO_INITDB_ROOT_PASSWORD=(je wachtwoord) \
 > -p 27017:27017 -v (naam van je volume):/data/db  \
 > mongo:7.0
+
+
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/50df5a49-31d0-4c41-8558-bea0a3f7a003)
+
 
 
 3) Kijk na of de container aan het runnen is door 'docker ps' in te geven in je terminal.
