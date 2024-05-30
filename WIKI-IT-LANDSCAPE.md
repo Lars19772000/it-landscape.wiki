@@ -115,18 +115,28 @@ Opstart-instructies:
 1) Haal de recentste versie van de MySQL image binnen. Open je terminal en type in:
 > docker run -d --name (naam van je container) -e MYSQL_ROOT_PASSWORD=(je wachtoord) mysql:latest
 
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/b55df3da-0ed6-4922-b34b-62a190101df5)
+
+
 2) Haal de recentste versie van de Drupal image binnen. Type in je terminal:
 > docker run -d --name (naam van je container) -p 8080:80 --link (naam van je database) -e MYSQL_ROOT_USERNAME=root -e MYSQL_ROOT_PASSWORD (je wachtoord) drupal:latest
+
+
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/616b3994-3e62-4d04-afa9-f5f4ee1f170e)
 
 3) Open je webbrowser en geef het volgende in je URL-balk:
 localhost:8080 en vervoledig de configuratie van je website.
 
-4) Kies voor MySQL bij Database type. Geef de datatbase naam, username en password op dat je hebt gebruikt om deze aan te maken.
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/61fccf67-ff75-49e8-af49-ac351229e2c4)
+
+
+4) Kies voor MySQL bij Database type. Geef de database naam, username en password op dat je hebt gebruikt om deze aan te maken.
 
 5) Bij advanced options, geef de naam van de container naam van MySQL.
 
-6) Installeer vervolgens Drupal  en kies voor een e-mailadress, username en password voor je site.
+6) Installeer vervolgens Drupal  en kies voor een e-mailadres, username en password voor je site.
 Je kan ook je regionale instellingen aanpassen (land en tijdzone).
+
 
 
 GEBRUIKE BRON(NEN):
