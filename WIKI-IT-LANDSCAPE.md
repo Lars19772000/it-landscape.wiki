@@ -146,6 +146,9 @@ Jouw cv pagina:
 
 1) Open je terminal op je computer
 
+<img width="829" alt="Schermafbeelding 2024-05-30 100032" src="https://github.com/Lars19772000/it-landscape/assets/55390608/61ef7e43-1533-4010-a117-8956610a8554">
+
+
 2) Geef de volgende command in om een container te runnen met de MongoDB image:
 > docker run -d --name (naam van je database) \
 > -e MONGO_INITDB_ROOT_USERNAME=(je username) \
