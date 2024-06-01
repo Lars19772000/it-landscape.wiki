@@ -148,15 +148,33 @@ https://www.youtube.com/watch?v=33K78rUWX0o&ab_channel=D4Drupal
 
 
 
-Jouw cv pagina:
+## CV PAGINA
 
-•	Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken.
+1. Klik op 'Inhoud'.
+
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/109e4907-eb82-4344-8172-f89a2ae8590c)
 
 
-•	Voeg screenshots toe waarbij je de stappen aantoont.
+2. Klik op 'Inhoud toevoegen'.
+
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/b8d729e1-b53b-417b-8608-a69b92b26517)
 
 
-•	Voeg ook een screenshot toe met het eindresultaat
+3. Klik op 'Eenvoudige pagina'.
+
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/6ab02385-a1db-4112-a587-bf48c5ee4856)
+
+
+4. Geef je pagina een gepaste titel en voeg inhoud toe aan je pagina. Als je een voorbeeld wilt van je website, kan je klikken op de knop 'Voorbeeldweergave' onderaan. Als je klaar bent met je pagina, klik je op opslaan.
+
+
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/5607e339-a76f-4e80-bbcd-c3f7dea545de)
+
+
+5. Als je vanboven op 'Inhoud' klikt, vind je allerhande info over ja pagina. Hierin kan je navigeren naar ja pagina door op de titel te klikken. Ook kan je eventuele bewerkingen uitvoeren.
+
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/a0b3a99c-d18f-4634-87e6-0ec408929df3)
+
 
 Enkel de stappen voor het aanmaken van een CV konden worden gedocumenteerd. Men zou hier een thema voor kunnen gebruiken in plaats van deze zelf aan te maken. Jammer genoeg heeft Drupal een zeer beperkt aantal thema's voor een CV. De enkele die beschikbaar zijn draaien alleen maar op verouderde versies van Drupal.
 
