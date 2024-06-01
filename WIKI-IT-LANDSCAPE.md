@@ -138,6 +138,9 @@ localhost:8080 en vervoledig de configuratie van je website.
 6) Installeer vervolgens Drupal  en kies voor een e-mailadres, username en password voor je site.
 Je kan ook je regionale instellingen aanpassen (land en tijdzone).
 
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/49e1d9d1-ab68-49d1-8ef9-5b59ee9d64c0)
+
+
 
 
 BRON(NEN):
