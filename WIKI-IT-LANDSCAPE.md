@@ -158,6 +158,8 @@ Jouw cv pagina:
 
 •	Voeg ook een screenshot toe met het eindresultaat
 
+Enkel de stappen voor het aanmaken van een CV konden worden gedocumenteerd. Men zou hier een thema voor kunnen gebruiken in plaats van deze zelf aan te maken. Jammer genoeg heeft Drupal een zeer beperkt aantal thema's voor een CV. De enkele die beschikbaar zijn draaien alleen maar op verouderde versies van Drupal.
+
 
 
 
