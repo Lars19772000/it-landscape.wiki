@@ -212,6 +212,9 @@ Een instantie van een MongoDB databse bevat collection. Dit zijn documents die d
 > mongo:7.0
 
 
+De reden waarom er hier een volume wordt toegevoegd is omdat je data anders verloren gaat als je je database sluit. Door het toevoegen van een volume blijft deze info bewaart en kan je deze opvragen als je je database herstart.
+
+
 ![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/50df5a49-31d0-4c41-8558-bea0a3f7a003)
 
 
