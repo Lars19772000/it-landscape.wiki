@@ -80,6 +80,13 @@ Voorbeeld van de inhoud van een Dockerfile:
 •	Introductie tot Docker Compose en hoe het wordt gebruikt om meerdere Docker-containers te beheren.
 •	Voorbeeld van een eenvoudig docker-compose.yml-bestand voor het opzetten van een omgeving met meerdere services. Je mag hiervoor het docker-compose.yml bestand gebruiken van het voorbeeldproject.
 
+Hier is een voorbeeld van een Docker Compose file dat wordt gebruikt voor het beheren van een database van MongoDB.
+
+![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/a740dfc4-0c82-41ec-a97a-c1a67c16d3b5)
+
+Zoals je kan zijn worden er services, netwerken, volume version, etc... bepaald binnen een Docker Compose file. Het handige hieraan is dat deze informatie kan worden geplaatst in slechts een file. Dit vereenvoudigd het beheer van je applicatie aanzienlijk.
+
+
 
 EIGEN ERVARING MET DOCKER
 
