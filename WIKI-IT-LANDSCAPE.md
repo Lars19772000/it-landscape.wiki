@@ -95,6 +95,8 @@ EIGEN ERVARING MET DOCKER
 
 # CMS
 
+CMS staat voor 'Content Management System'. Dit is een software waarmee mensen makkelijk een website kunnen opzetten en beheren. Mensen zonder enige kennis van coderen kunnen al dit doen zonder enige technische kennis te hebben. Er bestaan verschillende soorten CMS software. De CMS waarvoor ik heb gekozen is Drupal.
+
 Ik heb voor Drupal gekozen omdat dit een CMS is die mij nog niet bekend was. Ik hoop met de opdracht meer kennis en inzicht te krijgen over Drupal.
 Drupal is ontwikkeld door Dries Buytaert in 2001. Origineel was Drupal een bulletin board system.
 
@@ -103,7 +105,7 @@ EDITORS:
 Voor Drupal zijn er heel wat editors. Enkele voorbeelden zijn PhpStorm en Sublime Text.
 
 ACHTERLIGGENDE PROGRAMMEERTAAL:
-De archterliggende programmeertaal voor Drupal is PHP. Deze programmeertaal wordt gebruikt voor het aanmaken van dynamische websites.
+De achterliggende programmeertaal voor Drupal is PHP. Deze programmeertaal wordt gebruikt voor het aanmaken van dynamische websites.
 
 POPULAIRE WEBSITES:
 Enkele populaire website die gebruik maken van deze CMS zijn Tesla Motors, Nokia en de website van de Universiteit van Oxford.
