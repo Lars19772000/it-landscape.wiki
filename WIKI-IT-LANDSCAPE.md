@@ -9,10 +9,10 @@
 ### Images:
 Dit is softwarepakket/softwarebundel dat alles bevat om een applicatie uit te voeren. Deze image zegt hoe een Docker container moet worden aangemaakt en bepaalt welke softwarecomponenten er worden uitgevoerd en hoe.
 
-### Containers:
+### Containers
 Nadat een image is  aangemaakt, kan deze worden verpakt in een container. Deze container bevat de applicatie en kan gedeeld worden met andere.
 
-### Dockerfile:
+### Dockerfile
 Deze file dien je aan te maken in de applicatie waarvan je wenst een image te maken. Deze file moet geen extension hebben.
 
 Een voorbeeld van de inhoud van een Dockerfile is:
@@ -39,7 +39,7 @@ Een voorbeeld van de inhoud van een Dockerfile is:
 >CMD ["node", "src/index.js"]
 --> Dit specificeert het startcommando dat wordt uitgevoerd wanneer je de container wordt opstart. In dit geval zal de container proberen de applicatie te starten door node src/index.js uit te voeren. Dit betekent dat het bestand van de applicatie zich bevindt in src/index.js.
 
-### Docker Hub:
+### Docker Hub
 
 Docker Hub is een platform waarop je makkelijk containers kan delen met anderen! Zo kan je andere makkelijk uit de bres helpen door hun een versie ter beschikking te stellen van een applicatie die wel werkt op hun computer.
 
@@ -60,7 +60,7 @@ Docker Hub is een platform waarop je makkelijk containers kan delen met anderen!
 
 
 
-## Basiscommando's:
+## Basiscommando's
 
 docker run  Wordt gebruikt om container aan te maken
 Voorbeeld: docker run -dp 80:80 docker/getting-started
@@ -77,7 +77,7 @@ docker images  Geeft een overzicht van alle images die zijn aangemaakt/binnen
 
 
 
-## Docker Compose:
+## Docker Compose
 
 Hier is een voorbeeld van een Docker Compose file dat wordt gebruikt voor het beheren van een database van MongoDB.
 
@@ -119,7 +119,7 @@ Enkele populaire website die gebruik maken van deze CMS zijn Tesla Motors, Nokia
 
 
 
-## Opstart-instructies:
+## Opstart-instructies
 
 
 1) Haal de recentste versie van de MySQL image binnen. Open je terminal en type in:
@@ -180,13 +180,13 @@ Je kan ook je regionale instellingen aanpassen (land en tijdzone).
 
 Enkel de stappen voor het aanmaken van een CV konden worden gedocumenteerd. Men zou hier een thema voor kunnen gebruiken in plaats van deze zelf aan te maken. Jammer genoeg heeft Drupal een zeer beperkt aantal thema's voor een CV. De enkele die beschikbaar zijn draaien alleen maar op verouderde versies van Drupal.
 
-## BRON(NEN):
+## BRON(NEN)
 https://www.youtube.com/watch?v=33K78rUWX0o&ab_channel=D4Drupal 
 
 
 # MONGODB
 
-## Inleiding tot MongoDB:
+## Inleiding tot MongoDB
 
 MongoDB is een populaire non-relational document database.
 Informatie wordt opgeslagen in documenten. Enkele voorbeelden van deze formaten zijn JSON, YAML, BSON
@@ -283,7 +283,7 @@ docker compose up -d
 ![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/54eedb5c-8fcb-4b38-b7c1-bb8c11bd857d)
 
 
-## BRON(NEN):
+## BRON(NEN)
 https://www.youtube.com/watch?v=gFjpv-nZO0U&ab_channel=ScriptBytes
 
 
