@@ -63,19 +63,6 @@ met bijhorende informatie zoals container ID, naam van de gebruikte image, wanne
 
 
 
-•	Korte uitleg van de functie van elk commando en hoe het te gebruiken.
-
-1.	Dockerfile:
-Deze file dien je aan te maken in de applicatie waarvan je wenst een image te maken. Deze file moet geen extension hebben.
-
-Voorbeeld van de inhoud van een Dockerfile:
->FROM node:18-alpine
->WORKDIR /app
->COPY . .
->RUN yarn install --production
->CMD ["node", "src/index.js"]
-
-
 1.	Docker Compose:
 •	Introductie tot Docker Compose en hoe het wordt gebruikt om meerdere Docker-containers te beheren.
 •	Voorbeeld van een eenvoudig docker-compose.yml-bestand voor het opzetten van een omgeving met meerdere services. Je mag hiervoor het docker-compose.yml bestand gebruiken van het voorbeeldproject.
