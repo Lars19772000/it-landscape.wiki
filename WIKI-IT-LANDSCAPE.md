@@ -45,7 +45,7 @@ Docker Hub is een platform waarop je makkelijk containers kan delen met anderen!
 
 
 
-1.	Installatie-instructies:
+## Installatie van Docker
 
 - Ga naar https://www.docker.com/products/docker-desktop/
 - Klik op het dropdown menu en selecteer voor welk besturingssysteem je Docker wilt downloaden.
@@ -60,27 +60,24 @@ Docker Hub is een platform waarop je makkelijk containers kan delen met anderen!
 
 
 
-1.	Basiscommando's:
-•	Overzicht van enkele basiscommando's voor Docker, zoals: 
+## Basiscommando's:
 
-•	docker run  Wordt gebruikt om container aan te maken
+docker run  Wordt gebruikt om container aan te maken
 Voorbeeld: docker run -dp 80:80 docker/getting-started
 In dit voorbeeld wordt er een container aangemaakt met als naam ‘getting-started’. Deze wordt opgezet op poort 80 van je computer.
 
-•	docker build  Wordt gebruikt voor het aanmaken van een image
-	   Voorbeeld: docker build -t getting-started.
-	In dit voorbeeld wordt er een image aangemaakt met de naam ‘getting started’.
+docker build  Wordt gebruikt voor het aanmaken van een image
+Voorbeeld: docker build -t getting-started.
+In dit voorbeeld wordt er een image aangemaakt met de naam ‘getting started’.
 
-•	docker ps  Toont alle containers die je hebt aangemaakt/hebt binnengehaald 
+docker ps  Toont alle containers die je hebt aangemaakt/hebt binnengehaald 
 met bijhorende informatie zoals container ID, naam van de gebruikte image, wanneer container is aangemaakt, hoe lang deze actief is, de gebruikte poort en de naam van de container.
 
-•	docker images  Geeft een overzicht van alle images die zijn aangemaakt/binnengehaald op je computer met bijhorende info zoals de naam van de image, de tag, de image ID, wanneer deze is aangemaakt en de grootte.
+docker images  Geeft een overzicht van alle images die zijn aangemaakt/binnengehaald op je computer met bijhorende info zoals de naam van de image, de tag, de image ID, wanneer deze is aangemaakt en de grootte.
 
 
 
-1.	Docker Compose:
-•	Introductie tot Docker Compose en hoe het wordt gebruikt om meerdere Docker-containers te beheren.
-•	Voorbeeld van een eenvoudig docker-compose.yml-bestand voor het opzetten van een omgeving met meerdere services. Je mag hiervoor het docker-compose.yml bestand gebruiken van het voorbeeldproject.
+## Docker Compose:
 
 Hier is een voorbeeld van een Docker Compose file dat wordt gebruikt voor het beheren van een database van MongoDB.
 
@@ -90,7 +87,7 @@ Zoals je kan zijn worden er services, netwerken, volume version, etc... bepaald 
 
 
 
-EIGEN ERVARING MET DOCKER
+## Eigen ervaring met Docker
 
 -	(Zéér) handige tool voor het pushes/verspreiden van softwarepakketten zoals een SaaS (Software as a Service)
 -	Gebruiksvriendelijke UI/UX (Docker Desktop)
@@ -104,24 +101,25 @@ EIGEN ERVARING MET DOCKER
 
 # CMS
 
+## Inleiding CMS/Drupal
 CMS staat voor 'Content Management System'. Dit is een software waarmee mensen makkelijk een website kunnen opzetten en beheren. Mensen zonder enige kennis van coderen kunnen al dit doen zonder enige technische kennis te hebben. Er bestaan verschillende soorten CMS software. De CMS waarvoor ik heb gekozen is Drupal.
 
 Ik heb voor Drupal gekozen omdat dit een CMS is die mij nog niet bekend was. Ik hoop met de opdracht meer kennis en inzicht te krijgen over Drupal.
 Drupal is ontwikkeld door Dries Buytaert in 2001. Origineel was Drupal een bulletin board system.
 
 
-EDITORS:
+### Editors
 Voor Drupal zijn er heel wat editors. Enkele voorbeelden zijn PhpStorm en Sublime Text.
 
-ACHTERLIGGENDE PROGRAMMEERTAAL:
+### Achterliggende programmeertaal
 De achterliggende programmeertaal voor Drupal is PHP. Deze programmeertaal wordt gebruikt voor het aanmaken van dynamische websites.
 
-POPULAIRE WEBSITES:
+### Populaire websites
 Enkele populaire website die gebruik maken van deze CMS zijn Tesla Motors, Nokia en de website van de Universiteit van Oxford.
 
 
 
-Opstart-instructies:
+## Opstart-instructies:
 
 
 1) Haal de recentste versie van de MySQL image binnen. Open je terminal en type in:
@@ -150,13 +148,6 @@ localhost:8080 en vervoledig de configuratie van je website.
 Je kan ook je regionale instellingen aanpassen (land en tijdzone).
 
 ![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/49e1d9d1-ab68-49d1-8ef9-5b59ee9d64c0)
-
-
-
-
-BRON(NEN):
-https://www.youtube.com/watch?v=33K78rUWX0o&ab_channel=D4Drupal 
-
 
 
 ## CV PAGINA
@@ -189,7 +180,8 @@ https://www.youtube.com/watch?v=33K78rUWX0o&ab_channel=D4Drupal
 
 Enkel de stappen voor het aanmaken van een CV konden worden gedocumenteerd. Men zou hier een thema voor kunnen gebruiken in plaats van deze zelf aan te maken. Jammer genoeg heeft Drupal een zeer beperkt aantal thema's voor een CV. De enkele die beschikbaar zijn draaien alleen maar op verouderde versies van Drupal.
 
-
+## BRON(NEN):
+https://www.youtube.com/watch?v=33K78rUWX0o&ab_channel=D4Drupal 
 
 
 # MONGODB
@@ -291,7 +283,7 @@ docker compose up -d
 ![afbeelding](https://github.com/Lars19772000/it-landscape/assets/55390608/54eedb5c-8fcb-4b38-b7c1-bb8c11bd857d)
 
 
-BRON(NEN):
+## BRON(NEN):
 https://www.youtube.com/watch?v=gFjpv-nZO0U&ab_channel=ScriptBytes
 
 
