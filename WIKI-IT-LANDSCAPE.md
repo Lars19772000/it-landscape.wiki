@@ -24,6 +24,21 @@ Een voorbeeld van de inhoud van een Dockerfile is:
 >CMD ["node", "src/index.js"]
 
 
+>FROM node:18-alpine
+--> Dit slaagt op de basisimage die wordt gebruikt om de Docker container aan te maken. Hier wordt de image van Node.js versie 18 gebruikt dat gebaseerd is op de Alpine Linux. 
+
+>WORKDIR /app
+--> Hiermee wordt de working directory binnen de container waaruit je zal werken ingesteld. In dit voorbeeld wordt de map 'app' gebruikt als standaard werkmap.
+
+>COPY . .
+--> Deze regel kopieert alle bestanden en mappen uit je huidige directory op je computer naar de werkmap (/app) binnen de container. Het gebruik van . op beide kanten betekent dat de bron- en doelmap gelijk zijn, wat in dit geval betekent dat alles naar /app wordt gekopieerd.
+
+>RUN yarn install --production
+-->  Dit installeert de dependencies van je applicatie met Yarn, een package manager voor JavaScript. Door '--' toe te voegen, wordt ervoor gezorgd dat alleen de pakketten die nuttig worden beschouwd worden geïnstalleerd. Dit zorgt ervoor dat je inhoud van je container niet te groot is.
+
+>CMD ["node", "src/index.js"]
+--> Dit specificeert het startcommando dat wordt uitgevoerd wanneer je de container wordt opstart. In dit geval zal de container proberen de applicatie te starten door node src/index.js uit te voeren. Dit betekent dat het bestand van de applicatie zich bevindt in src/index.js.
+
 -	Docker Hub:
 
 Docker Hub is een platform waarop je makkelijk containers kan delen met anderen! Zo kan je andere makkelijk uit de bres helpen door hun een versie ter beschikking te stellen van een applicatie die wel werkt op hun computer.
