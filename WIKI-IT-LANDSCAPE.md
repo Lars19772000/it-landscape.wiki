@@ -6,13 +6,13 @@
 
 - Docker is een programma waarmee je applicaties met andere kan delen. Stel, een applicatie werkt op jouw computer maar niet op de computer van je vriend. Met Docker kan je een bepaalde ‘versie’ creëren van deze applicatie dat de nodige ‘dependenties’ verzamelt op de kunnen werken. Deze versie kan je dan delen met je vriend zodat de applicatie ook op zijn computer werkt!
 
--	Images:
+### Images:
 Dit is softwarepakket/softwarebundel dat alles bevat om een applicatie uit te voeren. Deze image zegt hoe een Docker container moet worden aangemaakt en bepaalt welke softwarecomponenten er worden uitgevoerd en hoe.
 
--	Containers:
+### Containers:
 Nadat een image is  aangemaakt, kan deze worden verpakt in een container. Deze container bevat de applicatie en kan gedeeld worden met andere.
 
--	Dockerfile:
+### Dockerfile:
 Deze file dien je aan te maken in de applicatie waarvan je wenst een image te maken. Deze file moet geen extension hebben.
 
 Een voorbeeld van de inhoud van een Dockerfile is:
@@ -39,7 +39,7 @@ Een voorbeeld van de inhoud van een Dockerfile is:
 >CMD ["node", "src/index.js"]
 --> Dit specificeert het startcommando dat wordt uitgevoerd wanneer je de container wordt opstart. In dit geval zal de container proberen de applicatie te starten door node src/index.js uit te voeren. Dit betekent dat het bestand van de applicatie zich bevindt in src/index.js.
 
--	Docker Hub:
+### Docker Hub:
 
 Docker Hub is een platform waarop je makkelijk containers kan delen met anderen! Zo kan je andere makkelijk uit de bres helpen door hun een versie ter beschikking te stellen van een applicatie die wel werkt op hun computer.
 
