@@ -7,7 +7,7 @@
 - Docker is een programma waarmee je applicaties met andere kan delen. Stel, een applicatie werkt op jouw computer maar niet op de computer van je vriend. Met Docker kan je een bepaalde ‘versie’ creëren van deze applicatie dat de nodige ‘dependenties’ verzamelt op de kunnen werken. Deze versie kan je dan delen met je vriend zodat de applicatie ook op zijn computer werkt!
 
 -	Images:
-Dit is een template dat bepaalt welke dependencies er nodig zijn om de applicatie op een andere computer te laten draaien.
+Dit is softwarepakket/softwarebundel dat alles bevat om een applicatie uit te voeren. Deze image zegt hoe een Docker container moet worden aangemaakt en bepaalt welke softwarecomponenten er worden uitgevoerd en hoe.
 
 -	Containers:
 Nadat een image is  aangemaakt, kan deze worden verpakt in een container. Deze container bevat de applicatie en kan gedeeld worden met andere.
